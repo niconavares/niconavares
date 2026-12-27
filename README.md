@@ -1,164 +1,52 @@
-<div align="center">
+<a href="https://nicolasnavares.es"><picture><source media="(max-width: 860px)" srcset=".github/img/cabecera-movil.svg"><img src=".github/img/cabecera.svg" width="100%" alt="Dejé que me atacaran para aprender a defender. Soy Nicolás Navares, analista de ciberseguridad junior. Busco mi primer puesto en un SOC o en un Blue Team. Tenerife, en remoto, turnos 24/7."></picture></a>
 
-# Nicolás Navares Sánchez
+<p>
+<a href="https://nicolasnavares.es"><img src=".github/img/boton-web.svg" alt="nicolasnavares.es"></a>
+<a href="https://linkedin.com/in/nicolas-navares-cybersecurity"><img src=".github/img/boton-linkedin.svg" alt="LinkedIn"></a>
+<a href="mailto:njnavares@protonmail.com"><img src=".github/img/boton-correo.svg" alt="Escribirme"></a>
+</p>
 
-### Blue Team / SOC · Ciberseguridad
+Tuve mi propia tienda de informática y desde 2018 trabajo en un distribuidor de Apple, donde he dado soporte técnico de primera línea. En noviembre de 2025 empecé el bootcamp de ciberseguridad de KeepCoding y lo acabé en julio de 2026.
 
-[![Disponible](https://img.shields.io/badge/Disponible%20para%20contrataci%C3%B3n-Junior%20SOC%20%7C%20Blue%20Team-22c55e?style=flat-square&logoColor=white)](mailto:njnavares@protonmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nicol%C3%A1s%20Navares-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicol%C3%A1s-navares-s%C3%A1nchez-a4610a46/)
-[![Email](https://img.shields.io/badge/njnavares@protonmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:njnavares@protonmail.com)
-[![Ubicación](https://img.shields.io/badge/Tenerife%2C%20España-Remoto%20%7C%20Presencial-64748b?style=flat-square)](mailto:njnavares@protonmail.com)
+En cada repositorio cuento qué hice, qué salió mal y qué corregí. En diciembre de 2026 los repasé, con ayuda de Claude, y volví a contar las cifras desde los datos. Lo que no cuadraba está escrito.
 
-</div>
+[English version](README.en.md)
 
----
+## Proyectos
 
-## Sobre mí
+<p>
+<a href="https://github.com/niconavares/tpot-honeypot-analysis"><img src=".github/img/tarjeta-socempire.svg" alt="SOCEmpire. Un servidor trampa, 16 días en Internet y más de un millón de ataques."></a>
+<a href="https://github.com/niconavares/Blue-Team"><img src=".github/img/tarjeta-blueteam.svg" alt="Blue Team. Cortafuegos, señuelo, detector y Windows, vigilados desde Elastic."></a>
+<a href="https://github.com/niconavares/DFIR"><img src=".github/img/tarjeta-forense.svg" alt="Forense. Un Windows comprometido, visto desde su disco y su memoria."></a>
+<a href="https://github.com/niconavares/Analisis-de-Malware"><img src=".github/img/tarjeta-malware.svg" alt="Análisis de malware. 101 muestras contra reglas YARA, y BadRabbit en una caja cerrada."></a>
+<a href="https://github.com/niconavares/AuditPro"><img src=".github/img/tarjeta-auditpro.svg" alt="AuditPro. Mi herramienta: audita una web, y de cada fallo da la prueba y el arreglo."></a>
+<a href="https://github.com/niconavares/Recopilacion-de-Informacion"><img src=".github/img/tarjeta-reconocimiento.svg" alt="Reconocimiento. Tres errores que encontré al volver a contar mis datos."></a>
+<a href="https://github.com/niconavares/Pentesting"><img src=".github/img/tarjeta-pentesting.svg" alt="Pentesting. Cinco formas de tomar una máquina, y qué habría visto un SOC."></a>
+<a href="https://github.com/niconavares/recon-dashboard"><img src=".github/img/tarjeta-recon.svg" alt="Recon Dashboard. Un panel de reconocimiento, y el fallo que encontré en mi código."></a>
+</p>
 
-Llevo **+18 años trabajando en tecnología** (K-tuin, Worten, MediaMarkt, Samsung) y en 2025 di el salto a la ciberseguridad completando el **Bootcamp Full Stack Cybersecurity de KeepCoding (Edición XI)**.
+## Dónde se ve cada cosa
 
-Lo que más me representa no es el bootcamp, sino mi **home lab**: un Intel NUC donde monto y pruebo mis propias herramientas de seguridad de principio a fin, sin depender de tutoriales cerrados. Me gusta entender cómo funcionan las cosas por dentro, no solo que funcionen.
-
-También he tocado el lado ofensivo (Red Team, pentesting) porque entender cómo piensa un atacante ayuda a defender mejor. Pero mi objetivo está claro: quiero especializarme en **Blue Team / SOC**.
-
----
-
-## Lo que aporto
-
-**Blue Team & SOC**
-- SIEM en producción real: Elastic Stack + Wazuh sobre red segmentada con pfSense, Suricata IDS/IPS y Cowrie honeypot activo
-- Detección, correlación de eventos y playbooks de respuesta ante incidentes
-- 18 años gestionando incidencias bajo presión en entornos de alto volumen con SLAs estrictos
-
-**Red Team & Ofensiva**
-- Simulación Red Team con evasión de Windows Defender: Havoc C2 + shellcode injection en proceso firmado
-- Bug Bounty activo en HackerOne — hallazgos críticos documentados en el programa de UPS
-
-**Desarrollo & Automatización**
-- Plataformas de seguridad full-stack propias: Django, Vue.js, Next.js, Python, Docker, integración de IA (Claude, Ollama)
-- Pipelines de reconocimiento automatizado encadenando 20+ herramientas del ecosistema offensive security
-
----
-
-## Stack
-
-**Seguridad ofensiva**
-
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
-![Nuclei](https://img.shields.io/badge/Nuclei-00ADD8?style=flat-square)
-![Havoc C2](https://img.shields.io/badge/Havoc%20C2-b91c1c?style=flat-square)
-![FFUF](https://img.shields.io/badge/ffuf-1a1a2e?style=flat-square)
-
-**Blue Team / SOC / SIEM**
-
-![Wazuh](https://img.shields.io/badge/Wazuh-3AADA8?style=flat-square)
-![Elastic SIEM](https://img.shields.io/badge/Elastic%20SIEM-005571?style=flat-square&logo=elasticsearch&logoColor=white)
-![Suricata](https://img.shields.io/badge/Suricata%20IDS%2FIPS-EF7B20?style=flat-square)
-![pfSense](https://img.shields.io/badge/pfSense-212121?style=flat-square)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-
-**Desarrollo & automatización**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Infraestructura & DevOps**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=flat-square)
-![OpenVPN](https://img.shields.io/badge/OpenVPN-EA7E20?style=flat-square&logo=openvpn&logoColor=white)
-
----
-
-## 🍯 Proyecto Destacado — SOCEmpire
-
-**Honeypot T-Pot desplegado en Google Cloud: +1.000.000 de ataques reales capturados y analizados en 16 días.**
-
-Despliegue de un honeypot multi-servicio, análisis forense de malware (Redtail/XMRig), mapeo MITRE ATT&CK, detección de tráfico Cobalt Strike y OSINT de atacantes. Proyecto final del Bootcamp KeepCoding.
-
-**[→ Ver el análisis completo](https://github.com/niconavares/tpot-honeypot-analysis)**
-
----
-
-## Proyectos propios — Home Lab
-
-> Herramientas de seguridad diseñadas, desarrolladas y desplegadas en producción sobre Intel NUC.
-
-| Proyecto | Descripción | Stack |
-|----------|-------------|-------|
-| [**VANTAGE**](https://github.com/niconavares/vantage) | Plataforma de auditoría de redes con escaneo (nmap, nuclei, masscan), análisis de vulnerabilidades por IA y generación de informes PDF profesionales para clientes | Django · Vue 3 · Celery · Redis · Claude AI · WeasyPrint |
-| [**VulnES**](https://github.com/niconavares/vulnes) | Agregador de CVEs críticos en español con análisis automático por LLM local. Self-hosted a 0€/mes con Cloudflare Tunnel | Next.js 15 · Python · Ollama · Supabase · Docker |
-| [**AuditPro**](https://github.com/niconavares/AuditPro) | Herramienta de auditoría web orientada a PYMEs. 65+ checks automatizados de SEO, rendimiento, seguridad y redes sociales | Node.js · Express · Vite · Docker |
-| [**Recon Dashboard**](https://github.com/niconavares/recon-dashboard) | Pipeline de reconocimiento automatizado para Bug Bounty: 20+ herramientas encadenadas (subfinder, amass, nuclei, ffuf, nmap, masscan...) + dashboard web para gestionar campañas | Bash · Streamlit · Docker |
-| [**Portfolio**](https://github.com/niconavares/web-portfolio) | Portfolio personal con diseño editorial oscuro, animaciones y contadores de estadísticas | React 18 · Framer Motion · Tailwind CSS |
-
----
-
-## Ciberseguridad — Práctica
-
-| Repo | Qué contiene |
-|------|-------------|
-| [**Red-Team**](https://github.com/niconavares/Red-Team) | Simulaciones Red Team: Havoc C2, shellcode injection en proceso firmado, evasión de Windows Defender |
-| [**Blue-Team**](https://github.com/niconavares/Blue-Team) | Home lab defensivo: SIEM, reglas de detección, alertas y playbooks SOC |
-| [**Pentesting**](https://github.com/niconavares/Pentesting) | Metodologías de intrusión, escaneo y explotación de vulnerabilidades |
-| [**Recopilacion-de-Informacion**](https://github.com/niconavares/Recopilacion-de-Informacion) | OSINT técnico, reconocimiento pasivo y activo — caso práctico KeepCoding |
-| [**Auditoria-WebGoat**](https://github.com/niconavares/Auditoria-WebGoat-KeepCoding) | Auditoría de seguridad web detectando vulnerabilidades OWASP Top 10 |
-| [**Criptografía**](https://github.com/niconavares/criptografia) | Implementaciones en Python: AES, RSA, SHA, HMAC, cifrados clásicos |
-
----
-
-## Infraestructura — Despliegues self-hosted
-
-| Repo | Descripción |
-|------|-------------|
-| [zabbix-docker](https://github.com/niconavares/zabbix-docker) | Zabbix 7.0 + MySQL 8 con Docker Compose |
-| [nextcloud-docker](https://github.com/niconavares/nextcloud-docker) | Nextcloud con MySQL en Docker |
-| [openvpn-server](https://github.com/niconavares/openvpn-server) | Servidor OpenVPN con CA y gestión de certificados |
-| [apache-https-duckdns](https://github.com/niconavares/apache-https-duckdns) | Apache + HTTPS automatizado con DuckDNS en Linux |
-| [redmine-manual-install](https://github.com/niconavares/redmine-manual-install) | Redmine 6.1 en Ubuntu con rbenv, MariaDB y Passenger |
-
----
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=niconavares&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=niconavares&layout=compact&theme=github_dark&hide_border=true&langs_count=8)
-
-</div>
-
----
+| Para | Con qué | Dónde se ve |
+|:--|:--|:--|
+| Vigilar una red | pfSense, Suricata, Cowrie, Elastic | [Blue Team](https://github.com/niconavares/Blue-Team) |
+| Entender un ataque real | T-Pot, Kibana, reglas Sigma, Splunk | [SOCEmpire](https://github.com/niconavares/tpot-honeypot-analysis) |
+| Investigar un equipo | Volatility 3, registro de Windows, Prefetch | [Forense](https://github.com/niconavares/DFIR) |
+| Reconocer malware | YARA, CAPE, MISP | [Análisis de malware](https://github.com/niconavares/Analisis-de-Malware) |
+| Buscar fallos | Nmap, Metasploit, Burp Suite | [Pentesting](https://github.com/niconavares/Pentesting) · [WebGoat](https://github.com/niconavares/Auditoria-WebGoat-KeepCoding) |
+| Seguir las CVE del día | NVD, CISA KEV, Python, Next.js | [VulnES](https://github.com/niconavares/vulnes) |
+| Montar servidores | Linux, Docker, Apache | [Zabbix](https://github.com/niconavares/zabbix-docker) · [Nextcloud](https://github.com/niconavares/nextcloud-docker) · [OpenVPN](https://github.com/niconavares/openvpn-server) · [HTTPS](https://github.com/niconavares/apache-https-duckdns) · [Redmine](https://github.com/niconavares/redmine-manual-install) |
+| Automatizar | Bash, GitHub Actions | [Nova Linux](https://github.com/niconavares/nova-linux) · [DevSecOps](https://github.com/niconavares/python-app-devsecops-ed11-niconavares) |
+| Cifrar y firmar | AES, RSA, HMAC, JWT | [Criptografía](https://github.com/niconavares/criptografia) |
+| Entrenar un modelo, y desconfiar de él | Random Forest | [Machine Learning](https://github.com/niconavares/Machine-Learning) |
 
 ## Formación
 
-| | |
-|-|-|
-| **Bootcamp Full Stack Cybersecurity** | KeepCoding · Google Campus · 2025–2026 |
-| **IBM Cybersecurity Analyst Professional Certificate** | IBM / Coursera · 2024 |
-| **Google Cybersecurity Professional Certificate** | Coursera · 260h · 2023 |
-| **Gestión de la Seguridad Informática en la Empresa** | Moba Skill Training · 100h · 2023 |
-| **Introduction to Cybersecurity** | Cisco Networking Academy · 2023 |
-| **Networking Devices and Basic Configuration** | Cisco Networking Academy · 2023 |
-| **Certificate in Cybersecurity Oriented to Pentesting** | 2025 |
+- **Bootcamp Full Stack Cybersecurity**, KeepCoding. De noviembre de 2025 a julio de 2026.
+- **Blue Team Junior Analyst (BTJA)**, Security Blue Team. Junio de 2026.
+- **Endpoint Security**, Cisco. Octubre de 2026.
+- **Google Cybersecurity Professional Certificate.** Agosto de 2025.
+- **IBM SkillsBuild Cybersecurity Certificate.** Junio de 2025.
+- En preparación: **Blue Team Level 1 (BTL1)**, Security Blue Team.
 
----
-
-<div align="center">
-
-**Buscando mi primera oportunidad como Junior SOC Analyst · Analista de Seguridad Junior · Blue Team Junior**
-
-Disponible para remoto · turnos 24/7 · incorporación inmediata
-
-[![Email](https://img.shields.io/badge/Escríbeme-njnavares%40protonmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:njnavares@protonmail.com)
-[![LinkedIn](https://img.shields.io/badge/Conéctate-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicol%C3%A1s-navares-s%C3%A1nchez-a4610a46/)
-
-</div>
+Las de Cisco, Google e IBM se pueden comprobar en [Credly](https://credly.com/users/nicolas-jose-navares-sanchez).
